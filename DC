@@ -1,15 +1,1 @@
-ai-support-ticket-classifier/
-│── data/
-│   └── tickets_sample.csv
-│── models/
-│── notebooks/
-│   └── model_training.ipynb
-│── src/
-│   ├── preprocess.py
-│   ├── train_model.py
-│   ├── predict.py
-│   └── dashboard_export.py
-│── outputs/
-│   └── tableau_export.csv
-│── README.md
-│── requirements.txt
+
